@@ -4,7 +4,7 @@
 
 [简体中文](README.md) | **English**
 
-[![repos](https://img.shields.io/badge/repos-266-blue)](https://github.com/orgs/quantskills/repositories) [![in-catalog](https://img.shields.io/badge/in--catalog-260-8a2be2)](https://ncn9g4d5xvof.feishu.cn/wiki/ZMD0w4rvoivnHVkoVwKcunkvn1g) [![Agents](https://img.shields.io/badge/Agents-21-d62728)](#cat-09) [![updated](https://img.shields.io/badge/updated-2026--12--03-lightgrey)](https://github.com/quantskills/quantskills/commits/main)
+[![repos](https://img.shields.io/badge/repos-269-blue)](https://github.com/orgs/quantskills/repositories) [![in-catalog](https://img.shields.io/badge/in--catalog-263-8a2be2)](https://ncn9g4d5xvof.feishu.cn/wiki/ZMD0w4rvoivnHVkoVwKcunkvn1g) [![Agents](https://img.shields.io/badge/Agents-21-d62728)](#cat-09) [![updated](https://img.shields.io/badge/updated-2026--12--04-lightgrey)](https://github.com/quantskills/quantskills/commits/main)
 
 **QUANTSKILLS** is an open community for **Quant Skills and Agents** in the AI Agent era. Initiated by [PandaAI](https://www.tqx.ai/), it helps quant developers turn trading experience, research methods, factor models, and strategy code into standardized assets that can be **searched, installed, validated, and shared**.
 
@@ -206,6 +206,9 @@ mindmap
 
 | Project | Description | Screenshot |
 |---|---|---|
+| [skill-return-curve-similarity](https://github.com/quantskills/skill-return-curve-similarity) | 按训练期有符号收益相关性识别冗余因子组并保留真实代表因子 | — |
+| [skill-hierarchical-ward](https://github.com/quantskills/skill-hierarchical-ward) | 在训练期欧氏曲线空间执行Ward层次聚类并选择真实代表因子 | — |
+| [skill-hierarchical-complete-linkage](https://github.com/quantskills/skill-hierarchical-complete-linkage) | 基于训练期相关距离执行完全连接层次聚类并选择真实代表因子 | — |
 | [skill-greedy-kmedoids](https://github.com/quantskills/skill-greedy-kmedoids) | 基于训练期相关距离运行确定性贪心K中心点聚类，以真实因子作为簇代表，记录分配、目标函数 | — |
 | [skill-spectral-clustering](https://github.com/quantskills/skill-spectral-clustering) | 基于训练期因子曲线构建相似度图并执行谱聚类，识别非线性因子群组，选择真实代表因子并输出可审计结果 | — |
 | [skill-opinion-to-ruler](https://github.com/quantskills/skill-opinion-to-ruler) | Converts trading opinions into testable rule fields and evaluates extraction accuracy and historical results after costs. | — |
