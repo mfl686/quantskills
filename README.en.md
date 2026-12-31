@@ -4,7 +4,7 @@
 
 [简体中文](README.md) | **English**
 
-[![repos](https://img.shields.io/badge/repos-300-blue)](https://github.com/orgs/quantskills/repositories) [![in-catalog](https://img.shields.io/badge/in--catalog-295-8a2be2)](https://ncn9g4d5xvof.feishu.cn/wiki/ZMD0w4rvoivnHVkoVwKcunkvn1g) [![Agents](https://img.shields.io/badge/Agents-21-d62728)](#cat-09) [![updated](https://img.shields.io/badge/updated-2026--12--30-lightgrey)](https://github.com/quantskills/quantskills/commits/main)
+[![repos](https://img.shields.io/badge/repos-300-blue)](https://github.com/orgs/quantskills/repositories) [![in-catalog](https://img.shields.io/badge/in--catalog-295-8a2be2)](https://ncn9g4d5xvof.feishu.cn/wiki/ZMD0w4rvoivnHVkoVwKcunkvn1g) [![Agents](https://img.shields.io/badge/Agents-21-d62728)](#cat-09) [![updated](https://img.shields.io/badge/updated-2026--12--31-lightgrey)](https://github.com/quantskills/quantskills/commits/main)
 
 **QUANTSKILLS** is an open community for **Quant Skills and Agents** in the AI Agent era. Initiated by [PandaAI](https://www.tqx.ai/), it helps quant developers turn trading experience, research methods, factor models, and strategy code into standardized assets that can be **searched, installed, validated, and shared**.
 
@@ -189,6 +189,7 @@ mindmap
 
 | Project | Description | Screenshot |
 |---|---|---|
+| [skill-strategy-lifecycle](https://github.com/quantskills/skill-strategy-lifecycle) | Replays point-in-time strategy states and compares exposure reductions, cooldown, retirement, and reactivation with costs. | — |
 | [skill-ipo-inquiry-risk](https://github.com/quantskills/skill-ipo-inquiry-risk) | 新股网下询价热度与次新股交易避坑助手 · 首日风险、机构买榜、行业热度、均线与 U 形的同股择时检验 | QuantStudio community Skill | — |
 | [skill-fund-quarterly-tracker](https://github.com/quantskills/skill-fund-quarterly-tracker) | 公募基金季报跟踪助手。按披露日查绩优新进与拥挤减仓，核验持有窗口、翻倍股和延迟入场。QuantStudio · PandaData · 研究用途。 | — |
 | [skill-microcap-stampede](https://github.com/quantskills/skill-microcap-stampede) | A 股小微盘踩踏预警灯与大小盘防御切仓交易助手 · QuantStudio Skill | Daily small-cap risk signals, next-open ETF rotation and historical drawdown and missed-rebound analysis. Research only. | — |
@@ -244,7 +245,6 @@ mindmap
 | [skill-lhb-seat-classifier](https://github.com/quantskills/skill-lhb-seat-classifier) | Classifies A-share trading seats, aggregates net purchases by participant type and tests their relationship to subsequent returns. | — |
 | [skill-disclosure-calendar](https://github.com/quantskills/skill-disclosure-calendar) | Compares A-share filing dates, earnings forecasts and preliminary results to flag delays and inconsistent disclosures. | — |
 | [skill-announcement-scoring](https://github.com/quantskills/skill-announcement-scoring) | Uses rules and a language model to assess the direction and strength of A-share announcements and explain each score. | — |
-| [skill-strategy-lifecycle](https://github.com/quantskills/skill-strategy-lifecycle) | Replays point-in-time strategy states and compares exposure reductions, cooldown, retirement, and reactivation with costs. | — |
 | [skill-q6-risk-budget](https://github.com/quantskills/skill-q6-risk-budget) | Compares equal weights, volatility targets and equal risk contributions under leverage, margin and turnover constraints. | — |
 | [skill-q4-seat-alpha](https://github.com/quantskills/skill-q4-seat-alpha) | Evaluates four futures position factors and an equal-weight blend for out-of-sample performance, look-ahead bias and overfitting. | — |
 | [skill-q2-roll-cta](https://github.com/quantskills/skill-q2-roll-cta) | Compares net returns, drawdowns and turnover under fixed-date, open-interest and gradual roll rules for one futures momentum signal. | — |

@@ -4,7 +4,7 @@
 
 **简体中文** | [English](README.en.md)
 
-[![仓库](https://img.shields.io/badge/%E4%BB%93%E5%BA%93-300-blue)](https://github.com/orgs/quantskills/repositories) [![百宝箱收录](https://img.shields.io/badge/%E7%99%BE%E5%AE%9D%E7%AE%B1%E6%94%B6%E5%BD%95-295-8a2be2)](https://ncn9g4d5xvof.feishu.cn/wiki/ZMD0w4rvoivnHVkoVwKcunkvn1g) [![Agents](https://img.shields.io/badge/Agents-21-d62728)](#cat-09) [![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--30-lightgrey)](https://github.com/quantskills/quantskills/commits/main)
+[![仓库](https://img.shields.io/badge/%E4%BB%93%E5%BA%93-300-blue)](https://github.com/orgs/quantskills/repositories) [![百宝箱收录](https://img.shields.io/badge/%E7%99%BE%E5%AE%9D%E7%AE%B1%E6%94%B6%E5%BD%95-295-8a2be2)](https://ncn9g4d5xvof.feishu.cn/wiki/ZMD0w4rvoivnHVkoVwKcunkvn1g) [![Agents](https://img.shields.io/badge/Agents-21-d62728)](#cat-09) [![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--31-lightgrey)](https://github.com/quantskills/quantskills/commits/main)
 
 **QUANTSKILLS** 是 AI Agent 时代的开放量化社区，聚焦 **Quant Skills（量化技能）** 与 **Agents（智能体）** 两类资产。由 [PandaAI](https://www.pandaaiquant.com/) 发起，帮助量化开发者把交易经验、研究方法、因子模型与策略代码，转化为**可检索、可安装、可验证、可分享**的标准化资产。
 
@@ -189,6 +189,7 @@ mindmap
 
 | 项目 | 说明 | 截图 |
 |---|---|---|
+| [skill-strategy-lifecycle](https://github.com/quantskills/skill-strategy-lifecycle) | 回放策略状态机，比较降权、冷却、退役和再激活规则的样本外表现与机会成本。 | — |
 | [skill-ipo-inquiry-risk](https://github.com/quantskills/skill-ipo-inquiry-risk) | 新股网下询价热度与次新股交易避坑助手 · 首日风险、机构买榜、行业热度、均线与 U 形的同股择时检验 | QuantStudio community Skill | — |
 | [skill-fund-quarterly-tracker](https://github.com/quantskills/skill-fund-quarterly-tracker) | 公募基金季报跟踪助手。按披露日查绩优新进与拥挤减仓，核验持有窗口、翻倍股和延迟入场。QuantStudio · PandaData · 研究用途。 | — |
 | [skill-microcap-stampede](https://github.com/quantskills/skill-microcap-stampede) | A 股小微盘踩踏预警灯与大小盘防御切仓交易助手 · QuantStudio Skill | Daily small-cap risk signals, next-open ETF rotation and historical drawdown and missed-rebound analysis. Research only. | — |
@@ -244,7 +245,6 @@ mindmap
 | [skill-lhb-seat-classifier](https://github.com/quantskills/skill-lhb-seat-classifier) | 区分龙虎榜席位类型，汇总各类席位净买入额，回测席位特征与后续收益的关系。 | — |
 | [skill-disclosure-calendar](https://github.com/quantskills/skill-disclosure-calendar) | 对照 A 股定期报告、业绩预告和业绩快报，检查披露延期和口径差异。 | — |
 | [skill-announcement-scoring](https://github.com/quantskills/skill-announcement-scoring) | 结合规则与语言模型评估 A 股公司公告的影响方向、强度和理由。 | — |
-| [skill-strategy-lifecycle](https://github.com/quantskills/skill-strategy-lifecycle) | 回放策略状态机，比较降权、冷却、退役和再激活规则的样本外表现与机会成本。 | — |
 | [skill-q6-risk-budget](https://github.com/quantskills/skill-q6-risk-budget) | 基于同一组 CTA 收益序列，在杠杆、保证金和换手成本约束下比较三种风险预算方案。 | — |
 | [skill-q4-seat-alpha](https://github.com/quantskills/skill-q4-seat-alpha) | 研究四种期货席位持仓因子及其等权组合，检验样本外表现、前视偏差和过拟合风险。 | — |
 | [skill-q2-roll-cta](https://github.com/quantskills/skill-q2-roll-cta) | 固定商品期货动量信号，比较定日、持仓量确认和渐进换月的扣费后收益、回撤与换手。 | — |
