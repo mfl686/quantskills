@@ -4,7 +4,7 @@
 
 [简体中文](README.md) | **English**
 
-[![repos](https://img.shields.io/badge/repos-300-blue)](https://github.com/orgs/quantskills/repositories) [![in-catalog](https://img.shields.io/badge/in--catalog-295-8a2be2)](https://ncn9g4d5xvof.feishu.cn/wiki/ZMD0w4rvoivnHVkoVwKcunkvn1g) [![Agents](https://img.shields.io/badge/Agents-21-d62728)](#cat-09) [![updated](https://img.shields.io/badge/updated-2026--12--31-lightgrey)](https://github.com/quantskills/quantskills/commits/main)
+[![repos](https://img.shields.io/badge/repos-300-blue)](https://github.com/orgs/quantskills/repositories) [![in-catalog](https://img.shields.io/badge/in--catalog-295-8a2be2)](https://ncn9g4d5xvof.feishu.cn/wiki/ZMD0w4rvoivnHVkoVwKcunkvn1g) [![Agents](https://img.shields.io/badge/Agents-21-d62728)](#cat-09) [![updated](https://img.shields.io/badge/updated-2027--01--01-lightgrey)](https://github.com/quantskills/quantskills/commits/main)
 
 **QUANTSKILLS** is an open community for **Quant Skills and Agents** in the AI Agent era. Initiated by [PandaAI](https://www.tqx.ai/), it helps quant developers turn trading experience, research methods, factor models, and strategy code into standardized assets that can be **searched, installed, validated, and shared**.
 
@@ -54,9 +54,9 @@ mindmap
 
 | Project | Description | Screenshot |
 |---|---|---|
-| [skill-tcn-factor-model](https://github.com/quantskills/skill-tcn-factor-model) | 用因果时序卷积提取因子历史特征，预测个股得分。 | — |
-| [skill-nam-factor-model](https://github.com/quantskills/skill-nam-factor-model) | 逐项分解因子贡献，解释个股预测得分。 | — |
-| [skill-leiden-factor-community](https://github.com/quantskills/skill-leiden-factor-community) | 基于因子相似图识别社区，筛选代表因子。 | — |
+| [skill-tcn-factor-model](https://github.com/quantskills/skill-tcn-factor-model) | Run reproducible cross-sectional factor experiments with a tcn model, seed ensembles, OOS evaluation, and TopN backtests. | — |
+| [skill-nam-factor-model](https://github.com/quantskills/skill-nam-factor-model) | Run reproducible cross-sectional factor experiments with a nam model, seed ensembles, OOS evaluation, and TopN backtests. | — |
+| [skill-leiden-factor-community](https://github.com/quantskills/skill-leiden-factor-community) | Train-only Leiden community detection on a factor similarity graph. | — |
 | [skill-dtw-factor-clustering](https://github.com/quantskills/skill-dtw-factor-clustering) | Train-only Dynamic Time Warping distance clustering on oriented factor curves. | — |
 | [skill-kshape-factor-clustering](https://github.com/quantskills/skill-kshape-factor-clustering) | Train-only K-Shape shape clustering on oriented factor curves. | — |
 | [skill-hk-us-fundamental-factor](https://github.com/quantskills/skill-hk-us-fundamental-factor) | Build, standardize, compare, and validate multi-factor fundamental panels for Hong Kong and US equities from PandaAI operating, market-financial, industry-median, price-volume, and financial-statement APIs. Use for quality, value, growth, momentum, low-risk, composite-score, percentile-rank, or cross-market stock-screening tasks. | — |
@@ -190,9 +190,9 @@ mindmap
 | Project | Description | Screenshot |
 |---|---|---|
 | [skill-strategy-lifecycle](https://github.com/quantskills/skill-strategy-lifecycle) | Replays point-in-time strategy states and compares exposure reductions, cooldown, retirement, and reactivation with costs. | — |
-| [skill-ipo-inquiry-risk](https://github.com/quantskills/skill-ipo-inquiry-risk) | 新股网下询价热度与次新股交易避坑助手 · 首日风险、机构买榜、行业热度、均线与 U 形的同股择时检验 | QuantStudio community Skill | — |
-| [skill-fund-quarterly-tracker](https://github.com/quantskills/skill-fund-quarterly-tracker) | 公募基金季报跟踪助手。按披露日查绩优新进与拥挤减仓，核验持有窗口、翻倍股和延迟入场。QuantStudio · PandaData · 研究用途。 | — |
-| [skill-microcap-stampede](https://github.com/quantskills/skill-microcap-stampede) | A 股小微盘踩踏预警灯与大小盘防御切仓交易助手 · QuantStudio Skill | Daily small-cap risk signals, next-open ETF rotation and historical drawdown and missed-rebound analysis. Research only. | — |
+| [skill-ipo-inquiry-risk](https://github.com/quantskills/skill-ipo-inquiry-risk) | Check IPO risk, disclosed institutional trades, peer momentum, trend and base recovery with matched entry and portfolio tests. | — |
+| [skill-fund-quarterly-tracker](https://github.com/quantskills/skill-fund-quarterly-tracker) | Tracks mutual-fund top-ten entries and crowded cuts, with net next-open portfolio tests at three holding horizons. | — |
+| [skill-microcap-stampede](https://github.com/quantskills/skill-microcap-stampede) | End-of-day China small-cap stress lights with next-open ETF targets, ten-day false alarms and costed drawdown comparisons. | — |
 | [skill-pca-kmeans-selection](https://github.com/quantskills/skill-pca-kmeans-selection) | Train-only PCA loading embedding and KMeans selection of original factor representatives. | — |
 | [skill-dl-tcn-shortterm](https://github.com/quantskills/skill-dl-tcn-shortterm) | 使用因果扩张 Temporal Convolutional Network 对沪深 A 股分钟线执行未来 1、2、3、5 个交易日的横截面收益排序研究，并以同数据、切分和预算的 LSTM 作为基准，生成可审计的数据、训练、速度和预测效果证据。用于运行或诊断 TCN 短线预测、核验感受野与因果卷积、PIT/walk-forward/purge/embargo、防止未来泄漏、比较 RankIC/Top 区域指标与训练吞吐，或判断研究模型是否达到冻结候选条件；不用于组合换手优化、券商连接、实盘交易或收益承诺。 | — |
 | [skill-ml-purged-cv](https://github.com/quantskills/skill-ml-purged-cv) | 审计任意金融特征、可训练时序模型或候选策略收益，并执行防泄漏的 Purged K-Fold、Embargo、CPCV、Causal Walk-Forward、PBO、DSR、Governed Holdout 与 Temporal Forward Evidence。用于检查未来函数、信息区间重叠、特征可用时间和血缘、Fold-Local 预处理、CPCV Path 稳健性、策略选择过拟合、预测是否在标签成熟前登记，以及在接受金融模型或策略前生成结构化验证证据。 | — |
@@ -396,9 +396,9 @@ Governance, scaffolding and templates (incl. the quantskills nav repo).
 
 | Project | Description | Screenshot |
 |---|---|---|
-| [registry](https://github.com/quantskills/registry) | Public display registry for QUANTSKILLS skill-* and agent-* assets. | — |
-| [quantskills](https://github.com/quantskills/quantskills) | QuantSkills组织的全景导航 ：面向 AI Agent 的开源量化 Skill & Agent 生态，从数据、因子研究、回测验证到风险监控与交易自动化。｜Open-source Quant Skills & Agents for AI-driven research, backtesting, risk and trading automation.——Panoramic navigator for the QuantSkills organization | — |
 | [.github](https://github.com/quantskills/.github) | — | — |
+| [quantskills](https://github.com/quantskills/quantskills) | QuantSkills组织的全景导航 ：面向 AI Agent 的开源量化 Skill & Agent 生态，从数据、因子研究、回测验证到风险监控与交易自动化。｜Open-source Quant Skills & Agents for AI-driven research, backtesting, risk and trading automation.——Panoramic navigator for the QuantSkills organization | — |
+| [registry](https://github.com/quantskills/registry) | Public display registry for QUANTSKILLS skill-* and agent-* assets. | — |
 | [agent-template](https://github.com/quantskills/agent-template) | Canonical template for portable QuantSkills agent projects. | — |
 | [skill-template](https://github.com/quantskills/skill-template) | Provides a template structure and instructions for QuantSkills skill projects. | — |
 
